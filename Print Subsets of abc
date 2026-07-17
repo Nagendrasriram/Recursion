@@ -1,0 +1,18 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+    String ch="abc";
+    Subset("",0,ch);
+    }
+    public static void Subset(String ans,int idx,String s)
+    {
+        if(idx==s.length())
+        {
+            System.out.print(ans+" ");
+            return;
+        }
+        char ch=s.charAt(idx);
+        Subset(ans+ch,idx+1,s);
+        Subset(ans,idx+1,s);
+    }
+}
